@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Surya Rapeti — AI Engineer</title>
+<meta name="description" content="Surya Rapeti — AI Engineer building agentic systems, RAG pipelines and production ML services with Python, LangGraph, LangChain, PyTorch and FastAPI.">
+<meta name="theme-color" content="#07070d">
+<meta property="og:title" content="Surya Rapeti — AI Engineer">
+<meta property="og:description" content="Agentic AI, RAG pipelines and production ML services.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%236ee7ff'/%3E%3Cstop offset='1' stop-color='%23a78bfa'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='100' height='100' rx='24' fill='%2307070d'/%3E%3Ctext x='50' y='68' font-size='54' font-family='monospace' font-weight='700' text-anchor='middle' fill='url(%23g)'%3ESR%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<canvas id="net" aria-hidden="true"></canvas>
+<div class="glow g1"></div><div class="glow g2"></div>
+
+<header class="nav" id="nav">
+  <a href="#top" class="logo"><span>SR</span>/ai</a>
+  <nav>
+    <a href="#about">About</a>
+    <a href="#experience">Experience</a>
+    <a href="#projects">Projects</a>
+    <a href="#skills">Stack</a>
+    <a href="#contact" class="btn small">Contact</a>
+  </nav>
+</header>
+
+<main id="top">
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <div class="pill"><i class="dot"></i> Open to AI Engineer roles</div>
+      <h1>Hi, I'm <span class="grad">Surya Rapeti</span>.<br>I build <span class="type" id="type"></span><span class="caret">|</span></h1>
+      <p class="lead">AI Engineer focused on <b>agentic systems</b>, <b>RAG pipelines</b> and production-ready ML services. I take models from notebook to a tested, low-latency API.</p>
+      <div class="cta">
+        <a href="#projects" class="btn primary">View projects →</a>
+        <a href="https://github.com/suryarapeti" target="_blank" rel="noopener" class="btn">GitHub</a>
+        <a href="https://linkedin.com/in/surya-rapeti" target="_blank" rel="noopener" class="btn">LinkedIn</a>
+      </div>
+      <div class="stats">
+        <div><b data-count="92" data-suffix="%">0</b><span>CNN accuracy,<br>plant disease</span></div>
+        <div><b data-count="40" data-suffix="%">0</b><span>query latency<br>reduction</span></div>
+        <div><b data-count="35" data-suffix="%">0</b><span>agent pipeline<br>latency cut</span></div>
+        <div><b data-count="9.0" data-dec="1">0</b><span>CGPA<br>B.Tech CSE</span></div>
+      </div>
+    </div>
+
+    <div class="term card" aria-label="Agent trace example">
+      <div class="term-bar"><i></i><i></i><i></i><span>agent_trace.py</span></div>
+      <pre id="term"></pre>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section id="about" class="sec">
+  <div class="wrap">
+    <p class="eyebrow">01 — About</p>
+    <h2>Engineering the layer between<br><span class="grad">models and products.</span></h2>
+    <div class="bento">
+      <div class="card span2 reveal">
+        <p>I'm a final-year Computer Science student at <b>IIIT Srikakulam (RGUKT)</b> graduating in 2026 with a <b>9.0 CGPA</b>. I work across the full AI stack — training CNNs in PyTorch, orchestrating multi-agent workflows in LangGraph, wiring retrieval with FAISS, and shipping it all behind FastAPI services.</p>
+        <p>I care about the unglamorous parts that make AI actually work: systematic debugging, caching, error handling, testing and clean modular design.</p>
+      </div>
+      <div class="card reveal">
+        <h3>🏆 Highlights</h3>
+        <ul class="ticks">
+          <li><b>Winner</b> — Techzite AI'Thon 2025</li>
+          <li><b>Top 5%</b> — IIT Ropar Deep Learning</li>
+          <li><b>Top 2%</b> — IIT Kharagpur NLP</li>
+        </ul>
+      </div>
+      <div class="card reveal">
+        <h3>🎓 Certifications</h3>
+        <ul class="ticks">
+          <li>ML Specialization — DeepLearning.AI (Andrew Ng)</li>
+          <li>IBM Data Science Professional Certificate</li>
+        </ul>
+      </div>
+      <div class="card reveal">
+        <h3>📍 Based in</h3>
+        <p class="muted">Visakhapatnam, Andhra Pradesh, India<br>Open to remote &amp; relocation.</p>
+      </div>
+      <div class="card reveal">
+        <h3>🧭 Focus</h3>
+        <div class="tags"><span>Agentic AI</span><span>RAG</span><span>LLM apps</span><span>MLOps basics</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCE -->
+<section id="experience" class="sec">
+  <div class="wrap">
+    <p class="eyebrow">02 — Experience</p>
+    <h2>Where I've <span class="grad">shipped.</span></h2>
+    <div class="timeline">
+      <article class="card tl reveal">
+        <div class="tl-head">
+          <div><h3>Data Science Intern — Software &amp; AI Engineering</h3><p class="org">PD Consulting · Remote</p></div>
+          <span class="date">Sep 2025 – Dec 2025</span>
+        </div>
+        <ul>
+          <li>Designed, developed and debugged production-ready <b>FastAPI</b> backend services using OOP, modular design and REST best practices.</li>
+          <li>Built and maintained AI automation workflows with <b>LangGraph</b> and <b>RAG pipelines</b>; resolved pipeline failures through root-cause analysis.</li>
+          <li>Worked in an Agile team — sprint planning, code reviews and iterative delivery via Git &amp; GitHub.</li>
+        </ul>
+        <div class="tags"><span>FastAPI</span><span>LangGraph</span><span>RAG</span><span>Agile</span></div>
+      </article>
+      <article class="card tl reveal">
+        <div class="tl-head">
+          <div><h3>Machine Learning Project Intern</h3><p class="org">Infosys · Andhra Pradesh, India</p></div>
+          <span class="date">Oct 2024 – Jan 2025</span>
+        </div>
+        <ul>
+          <li>Developed end-to-end Python <b>ML pipelines for energy forecasting</b> following the full SDLC, from requirements to deployment.</li>
+          <li>Debugged complex pipeline failures by isolating issues across preprocessing, training and inference stages.</li>
+          <li>Built SQL-backed forecasting and analytics modules consumed by downstream applications.</li>
+        </ul>
+        <div class="tags"><span>Python</span><span>SQL</span><span>Forecasting</span><span>SDLC</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section id="projects" class="sec">
+  <div class="wrap">
+    <p class="eyebrow">03 — Projects</p>
+    <h2>Selected <span class="grad">work.</span></h2>
+    <div class="projects">
+      <article class="card proj feat reveal">
+        <div class="proj-top"><span class="badge">Agentic AI · Computer Vision</span><span class="idx">01</span></div>
+        <h3>FarmersGPT</h3>
+        <p class="sub">Agentic AI system for agriculture</p>
+        <p>End-to-end system: a custom <b>CNN (92% accuracy)</b> detects plant diseases, and an LLM-powered layer generates remedies — from data pipeline to REST API. A <b>LangChain + FAISS RAG pipeline</b> answers 30+ crop-disease queries.</p>
+        <div class="metrics"><div><b>92%</b><span>accuracy</span></div><div><b>−40%</b><span>query latency</span></div><div><b>30+</b><span>disease queries</span></div></div>
+        <div class="tags"><span>PyTorch</span><span>LangChain</span><span>FAISS</span><span>FastAPI</span><span>CNN</span></div>
+      </article>
+
+      <article class="card proj reveal">
+        <div class="proj-top"><span class="badge">Multi-Agent · RAG</span><span class="idx">02</span></div>
+        <h3>Women's Health Research Assistant</h3>
+        <p>Multi-agent system on <b>LangGraph</b> using an orchestrator-agent pattern for symptom analysis and doctor-guided diagnosis, with real-time caching, error handling and inter-agent coordination.</p>
+        <div class="metrics"><div><b>−35%</b><span>end-to-end latency</span></div></div>
+        <div class="tags"><span>LangGraph</span><span>RAG</span><span>NLP</span><span>Multi-Agent</span></div>
+      </article>
+
+      <article class="card proj reveal">
+        <div class="proj-top"><span class="badge">Machine Learning</span><span class="idx">03</span></div>
+        <h3>Customer Survival &amp; Churn Prediction</h3>
+        <p>Full ML pipeline from ingestion to deployment-ready export. <b>Kaplan–Meier</b> survival analysis models customer lifetime value; preprocessing and retraining automated as a reusable module.</p>
+        <div class="metrics"><div><b>0.85</b><span>ROC-AUC</span></div><div><b>7K+</b><span>records</span></div></div>
+        <div class="tags"><span>Scikit-learn</span><span>Random Forest</span><span>Pandas</span><span>SQL</span></div>
+      </article>
+    </div>
+    <p class="more"><a href="https://github.com/suryarapeti" target="_blank" rel="noopener">See more on GitHub ↗</a></p>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section id="skills" class="sec">
+  <div class="wrap">
+    <p class="eyebrow">04 — Stack</p>
+    <h2>Tools I <span class="grad">reach for.</span></h2>
+    <div class="skills">
+      <div class="card reveal"><h3>AI / ML / NLP</h3><div class="tags big"><span class="hot">LLMs</span><span class="hot">RAG Pipelines</span><span class="hot">LangChain</span><span class="hot">LangGraph</span><span>PyTorch</span><span>TensorFlow</span><span>Scikit-learn</span></div></div>
+      <div class="card reveal"><h3>Backend &amp; APIs</h3><div class="tags big"><span class="hot">FastAPI</span><span>REST APIs</span><span>Microservices</span></div></div>
+      <div class="card reveal"><h3>Languages</h3><div class="tags big"><span class="hot">Python</span><span>Java</span><span>SQL</span><span>C++ (basics)</span></div></div>
+      <div class="card reveal"><h3>Data &amp; Databases</h3><div class="tags big"><span>Pandas</span><span>NumPy</span><span>SQLite</span><span>NoSQL concepts</span><span>Feature Engineering</span><span>Matplotlib</span><span>Seaborn</span></div></div>
+      <div class="card reveal"><h3>Cloud &amp; DevOps</h3><div class="tags big"><span>AWS</span><span>GCP (foundational)</span><span>Docker (basics)</span><span>Git / GitHub</span><span>CI/CD</span></div></div>
+      <div class="card reveal"><h3>Engineering practice</h3><div class="tags big"><span>OOP</span><span>DSA</span><span>Design Patterns</span><span>TDD</span><span>Unit Testing</span><span>Agile / Scrum</span></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section id="contact" class="sec">
+  <div class="wrap">
+    <div class="card contact reveal">
+      <p class="eyebrow">05 — Contact</p>
+      <h2>Let's build something <span class="grad">intelligent.</span></h2>
+      <p class="lead">I'm looking for AI Engineer roles where I can ship agentic and retrieval-powered products. The fastest way to reach me is email.</p>
+      <div class="cta center">
+        <a class="btn primary" href="mailto:surya286760@gmail.com">surya286760@gmail.com</a>
+        <a class="btn" href="https://linkedin.com/in/surya-rapeti" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" href="https://github.com/suryarapeti" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer><div class="wrap"><span>© <span id="yr"></span> Surya Rapeti</span><span>Built with plain HTML, CSS &amp; JS · hosted on GitHub Pages</span></div></footer>
+
+<script src="script.js"></script>
+</body>
+</html>
